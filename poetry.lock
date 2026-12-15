@@ -736,14 +736,14 @@ ssh = ["bcrypt (>=3.1.5)"]
 
 [[package]]
 name = "deepl"
-version = "2.0.1"
+version = "2.1.0"
 description = "Python library for the DeepL API."
 optional = false
 python-versions = "<4,>=3.9"
 groups = ["main"]
 files = [
-    {file = "deepl-2.0.1-py3-none-any.whl", hash = "sha256:16dc7219e115f209fab3aeba23b5dc814c595055b69123ba32acf100b38615ef"},
-    {file = "deepl-2.0.1.tar.gz", hash = "sha256:e4a32f94548b8649c190949be7521f5d43ab41ea0941a4efa5328c57c865fb15"},
+    {file = "deepl-2.1.0-py3-none-any.whl", hash = "sha256:2dded6f2b722f0b86fd86495c108356066d51c87759865149339c682558db322"},
+    {file = "deepl-2.1.0.tar.gz", hash = "sha256:35bb04d76da2beb6a2bf084a9601ab49c7567729b3bd1faf592472508cf5a530"},
 ]
 
 [package.dependencies]
